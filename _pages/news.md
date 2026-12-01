@@ -10,6 +10,12 @@ excerpt: "News."
 
 <hr style="border: none; border-top: 2px solid #000; margin: 10px 0;">
 
+**(2026-11)**
+Our paper "GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming" is out! Check our [arXiv preprint](https://arxiv.org/abs/2611.41845).
+
+**(2026-11)**
+I gave a talk at the [2026 INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in San Francisco on: "Designing First-Order Methods with Provable Guarantees via a Data-Driven Approach".
+
 **(2026-10)**
 Our paper "FOMTools: Development and AI-Assisted Code Generation for First-Order Methods" is out! Check our [arXiv preprint](https://arxiv.org/abs/2610.26743).
 

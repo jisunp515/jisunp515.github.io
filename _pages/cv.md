@@ -31,6 +31,10 @@ permalink: /cv/
 
 ### <u>PUBLICATIONS</u>
 
+- L. M. Baicev, **J. Park**, I. McInerney, and B. Stellato.
+**GPU-Accelerated Algorithm Hedging for Linear and Quadratic Programming.**
+*arXiv e-prints:2611.41845*, 2026.
+
 - V. Ranjan, D. Deza, A. Acharya, **J. Park**, and B. Stellato.
 **FOMTools: Development and AI-Assisted Code Generation for First-Order Methods.**
 *arXiv e-prints:2610.26743*, 2026.
